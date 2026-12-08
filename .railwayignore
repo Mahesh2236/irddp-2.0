@@ -1,0 +1,12 @@
+road-damage-ui/
+annotated-images/
+uploads/
+__pycache__/
+*.pyc
+reports.db
+.env
+.env.*
+dataset/
+runs/
+venv/
+.venv/
